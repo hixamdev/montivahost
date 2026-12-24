@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b32">
+  <meta name="description" content="Politique de confidentialité de MONTIVA, application de randonnée et de trekking dans les montagnes de l'Atlas marocain.">
+  <title>Politique de confidentialité – MONTIVA</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --green: #173b32;
+      --green-2: #285b4b;
+      --sand: #f4f1e8;
+      --ink: #25332e;
+      --muted: #66756e;
+      --line: #e4e9e4;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--sand);
+      color: var(--ink);
+      font: 16px/1.75 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: var(--green-2); text-underline-offset: 3px; }
+    .hero {
+      color: white;
+      padding: 64px 22px 58px;
+      background:
+        linear-gradient(135deg, rgba(15, 48, 39, .97), rgba(40, 91, 75, .91)),
+        radial-gradient(circle at 85% 20%, #91a88a, transparent 40%);
+    }
+    .hero-inner, main, footer { width: min(920px, calc(100% - 36px)); margin-inline: auto; }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-weight: 800; letter-spacing: .16em; font-size: .9rem;
+    }
+    .brand-mark {
+      width: 36px; height: 36px; display: grid; place-items: center;
+      border: 1px solid rgba(255,255,255,.45); border-radius: 11px;
+      font-size: 20px; letter-spacing: 0;
+    }
+    h1 { margin: 28px 0 8px; font-size: clamp(2rem, 6vw, 3.4rem); line-height: 1.12; }
+    .hero p { max-width: 650px; color: rgba(255,255,255,.83); margin: 12px 0 0; }
+    .updated {
+      display: inline-block; margin-top: 22px; padding: 6px 12px;
+      border: 1px solid rgba(255,255,255,.28); border-radius: 999px;
+      font-size: .88rem; color: #f1f5ef;
+    }
+    main { padding: 34px 0 58px; }
+    .layout { display: grid; grid-template-columns: 225px minmax(0, 1fr); gap: 24px; align-items: start; }
+    nav, article {
+      background: var(--white); border: 1px solid var(--line);
+      border-radius: 18px; box-shadow: 0 8px 28px rgba(28, 54, 42, .045);
+    }
+    nav { padding: 20px; position: sticky; top: 18px; }
+    nav strong { display: block; margin-bottom: 10px; color: var(--green); }
+    nav a {
+      display: block; padding: 5px 0; color: var(--muted);
+      text-decoration: none; font-size: .9rem; line-height: 1.45;
+    }
+    nav a:hover, nav a:focus { color: var(--green-2); text-decoration: underline; }
+    article { padding: clamp(22px, 5vw, 42px); }
+    section { scroll-margin-top: 20px; }
+    section + section { border-top: 1px solid var(--line); margin-top: 28px; padding-top: 25px; }
+    h2 { color: var(--green); font-size: 1.25rem; line-height: 1.35; margin: 0 0 12px; }
+    p { margin: 0 0 13px; }
+    ul { margin: 8px 0 15px; padding-left: 23px; }
+    li { margin: 5px 0; }
+    code {
+      background: #edf2ed; color: #254c3d; border-radius: 5px;
+      padding: 2px 6px; font-size: .9em; overflow-wrap: anywhere;
+    }
+    .contact {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 12px;
+      padding: 16px; margin-top: 14px; background: #f3f7f2;
+      border: 1px solid #e1ebe1; border-radius: 12px;
+    }
+    .contact a { font-weight: 650; overflow-wrap: anywhere; }
+    .copy {
+      border: 0; border-radius: 8px; padding: 8px 12px;
+      background: var(--green); color: white; font: inherit;
+      font-size: .85rem; cursor: pointer;
+    }
+    .copy:hover { background: var(--green-2); }
+    footer { color: var(--muted); text-align: center; padding: 0 0 34px; font-size: .88rem; }
+    @media (max-width: 720px) {
+      .hero { padding: 46px 0 42px; }
+      .layout { grid-template-columns: 1fr; }
+      nav { position: static; }
+      nav .links { display: grid; grid-template-columns: 1fr 1fr; gap: 7px 14px; }
+      article { padding: 23px 20px; }
+    }
+    @media (max-width: 390px) {
+      nav .links { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { background: white; }
+      .hero { background: white; color: black; padding: 20px 0; }
+      .hero p, .updated { color: #333; }
+      nav, .copy { display: none; }
+      .layout { display: block; }
+      article { box-shadow: none; border: 0; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">▲</span> MONTIVA</div>
+      <h1>Politique de confidentialité</h1>
+      <p>Randonnée et trekking dans les montagnes de l’Atlas marocain.</p>
+      <span class="updated">Dernière mise à jour : 24 décembre 2026</span>
+    </div>
+  </header>
+
+  <main>
+    <div class="layout">
+      <nav aria-label="Sommaire">
+        <strong>Sommaire</strong>
+        <div class="links">
+          <a href="#introduction">1. Introduction</a>
+          <a href="#donnees">2. Données utilisées</a>
+          <a href="#gps">3. Localisation GPS</a>
+          <a href="#stockage">4. Stockage des parcours</a>
+          <a href="#meteo">5. Météo et services externes</a>
+          <a href="#partage">6. Partage des données</a>
+          <a href="#conservation">7. Conservation et suppression</a>
+          <a href="#securite">8. Sécurité</a>
+          <a href="#permissions">9. Permissions Android</a>
+          <a href="#publicite">10. Publicité</a>
+          <a href="#mineurs">11. Mineurs</a>
+          <a href="#modifications">12. Modifications</a>
+          <a href="#contact">13. Contact</a>
+        </div>
+      </nav>
+
+      <article>
+        <section id="introduction">
+          <h2>1. Introduction</h2>
+          <p>Bienvenue sur MONTIVA, une application gratuite dédiée à la randonnée et au trekking dans les montagnes de l’Atlas marocain.</p>
+          <p>MONTIVA permet notamment de consulter des sommets et des itinéraires, d’obtenir des informations météorologiques, de se positionner grâce au GPS, d’enregistrer ses propres parcours et d’exporter ses traces au format GPX.</p>
+          <p>La présente politique explique quelles données peuvent être utilisées par l’application, comment elles sont traitées et quels sont les droits des utilisateurs.</p>
+          <p><strong>Développeur :</strong> Hixam<br>
+             <strong>Adresse de contact :</strong> <a href="mailto:out.tact@gmail.com">out.tact@gmail.com</a><br>
+             <strong>Application :</strong> MONTIVA<br>
+             <strong>Prix :</strong> Application gratuite.</p>
+        </section>
+
+        <section id="donnees">
+          <h2>2. Données utilisées par l’application</h2>
+          <p>MONTIVA peut utiliser les catégories de données suivantes pour assurer son fonctionnement :</p>
+          <ul>
+            <li><strong>Localisation GPS :</strong> pour afficher votre position sur la carte et permettre l’enregistrement de vos parcours.</li>
+            <li><strong>Traces GPS :</strong> pour enregistrer les itinéraires que vous effectuez pendant vos randonnées.</li>
+            <li><strong>Données météorologiques :</strong> pour afficher les conditions météo et les prévisions liées à votre zone géographique.</li>
+            <li><strong>Données techniques :</strong> certaines informations nécessaires au fonctionnement et à la sécurité de l’application peuvent être traitées par Android ou par les services externes utilisés.</li>
+          </ul>
+          <p>MONTIVA ne demande pas la création d’un compte utilisateur pour accéder à ses fonctionnalités principales.</p>
+        </section>
+
+        <section id="gps">
+          <h2>3. Utilisation de la localisation GPS</h2>
+          <p>MONTIVA utilise la permission Android <code>ACCESS_FINE_LOCATION</code>.</p>
+          <p>Cette permission permet à l’application d’accéder à votre position GPS précise, notamment pour :</p>
+          <ul>
+            <li>Afficher votre position actuelle.</li>
+            <li>Vous aider à vous orienter pendant une randonnée.</li>
+            <li>Enregistrer votre parcours GPS lorsque vous démarrez volontairement un enregistrement.</li>
+            <li>Associer votre position aux fonctionnalités de navigation et de randonnée.</li>
+          </ul>
+          <p>L’enregistrement d’un parcours peut continuer lorsque l’écran est éteint ou lorsque le téléphone est verrouillé, tant que l’enregistrement est actif.</p>
+          <p>Pour assurer ce fonctionnement, MONTIVA utilise un service de localisation au premier plan (<em>Foreground Service</em>).</p>
+          <p>Ce service utilise notamment les permissions :</p>
+          <ul>
+            <li><code>FOREGROUND_SERVICE</code></li>
+            <li><code>FOREGROUND_SERVICE_LOCATION</code></li>
+          </ul>
+          <p>Une notification persistante peut être affichée pendant l’enregistrement afin d’informer l’utilisateur que le suivi GPS est en cours.</p>
+          <p>L’utilisateur peut arrêter l’enregistrement depuis l’application.</p>
+          <p>MONTIVA ne déclare pas utiliser la permission <code>ACCESS_BACKGROUND_LOCATION</code> dans sa configuration actuellement communiquée par le développeur.</p>
+        </section>
+
+        <section id="stockage">
+          <h2>4. Stockage des parcours GPS</h2>
+          <p>Les parcours enregistrés par l’utilisateur sont stockés localement sur son appareil.</p>
+          <p>Ils peuvent être consultés et gérés depuis l’application.</p>
+          <p>MONTIVA ne prévoit pas de transmettre automatiquement ces parcours vers un serveur central.</p>
+          <p>L’utilisateur peut choisir d’exporter ses traces au format GPX. Cet export est déclenché volontairement par l’utilisateur, qui reste responsable du partage éventuel du fichier.</p>
+        </section>
+
+        <section id="meteo">
+          <h2>5. Données météorologiques et services externes</h2>
+          <p>MONTIVA utilise une API météorologique externe pour afficher des informations sur les conditions météo et les prévisions.</p>
+          <p>Selon le fonctionnement de cette API, des informations telles que les coordonnées géographiques ou la localisation demandée peuvent être transmises au fournisseur du service afin d’obtenir les prévisions correspondantes.</p>
+          <p>Le traitement de ces informations est également soumis à la politique de confidentialité du fournisseur concerné.</p>
+        </section>
+
+        <section id="partage">
+          <h2>6. Partage des données</h2>
+          <p>MONTIVA ne vend pas les données personnelles ou les informations de localisation de ses utilisateurs.</p>
+          <p>Les traces GPS restent stockées localement sur l’appareil, sauf si l’utilisateur décide de les exporter ou de les partager avec un autre service.</p>
+          <p>Certaines données peuvent toutefois être transmises aux services externes indispensables au fonctionnement de certaines fonctionnalités, notamment le service météorologique.</p>
+        </section>
+
+        <section id="conservation">
+          <h2>7. Conservation et suppression des données</h2>
+          <p>Les parcours GPS enregistrés sont conservés localement sur le téléphone de l’utilisateur.</p>
+          <p>L’utilisateur peut supprimer ses parcours depuis l’application si cette fonctionnalité est disponible, ou supprimer les données de l’application depuis les paramètres Android.</p>
+          <p>Les fichiers GPX exportés sont conservés à l’emplacement choisi par l’utilisateur et peuvent être supprimés directement depuis son appareil.</p>
+          <p>Les éventuelles données traitées par des services externes sont soumises aux règles de conservation de ces fournisseurs.</p>
+        </section>
+
+        <section id="securite">
+          <h2>8. Sécurité des données</h2>
+          <p>Le développeur prend des mesures raisonnables pour limiter les risques d’accès non autorisé aux données utilisées par MONTIVA.</p>
+          <p>Toutefois, aucun système informatique ou moyen de stockage ne peut garantir une sécurité absolue.</p>
+          <p>Il est recommandé de protéger son téléphone et de ne partager les fichiers GPX qu’avec des personnes ou services de confiance.</p>
+        </section>
+
+        <section id="permissions">
+          <h2>9. Permissions Android utilisées</h2>
+          <p>MONTIVA peut utiliser les permissions suivantes :</p>
+          <ul>
+            <li><code>ACCESS_FINE_LOCATION</code> : accès à la position GPS précise.</li>
+            <li><code>FOREGROUND_SERVICE</code> : exécution d’un service au premier plan.</li>
+            <li><code>FOREGROUND_SERVICE_LOCATION</code> : exécution du service de localisation au premier plan.</li>
+          </ul>
+          <p>La permission <code>ACCESS_BACKGROUND_LOCATION</code> n’est pas utilisée selon les informations techniques communiquées par le développeur.</p>
+          <p>Ces permissions sont nécessaires aux fonctionnalités de localisation et d’enregistrement des parcours.</p>
+        </section>
+
+        <section id="publicite">
+          <h2>10. Publicité</h2>
+          <p>MONTIVA est une application gratuite.</p>
+          <p>Selon les informations actuellement communiquées, l’application ne repose pas sur la publicité ciblée.</p>
+          <p>Si des services publicitaires ou des outils d’analyse sont ajoutés ultérieurement, cette politique sera mise à jour afin d’expliquer les données concernées.</p>
+        </section>
+
+        <section id="mineurs">
+          <h2>11. Protection des mineurs</h2>
+          <p>MONTIVA n’a pas pour objectif de collecter volontairement des informations personnelles concernant les enfants.</p>
+          <p>Les parents ou représentants légaux sont invités à accompagner les mineurs dans l’utilisation des fonctionnalités GPS et de partage de parcours.</p>
+        </section>
+
+        <section id="modifications">
+          <h2>12. Modifications de cette politique</h2>
+          <p>Cette politique de confidentialité peut être modifiée pour tenir compte des évolutions de MONTIVA, de ses fonctionnalités ou des exigences réglementaires.</p>
+          <p>La version actualisée sera publiée sur la page officielle de la politique de confidentialité.</p>
+        </section>
+
+        <section id="contact">
+          <h2>13. Contact</h2>
+          <p>Pour toute question concernant cette politique de confidentialité, l’utilisation des données ou les fonctionnalités de MONTIVA, vous pouvez contacter le développeur :</p>
+          <div class="contact">
+            <div><strong>Hixam – MONTIVA</strong><br><a id="contactEmail" href="mailto:out.tact@gmail.com">out.tact@gmail.com</a></div>
+            <button class="copy" type="button" id="copyEmail">Copier l’e-mail</button>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer>© 2026 MONTIVA · Politique de confidentialité</footer>
+
+  <script>
+    document.getElementById('copyEmail').addEventListener('click', async function () {
+      const email = document.getElementById('contactEmail').textContent.trim();
+      try {
+        await navigator.clipboard.writeText(email);
+        this.textContent = 'E-mail copié !';
+      } catch (error) {
+        window.location.href = 'mailto:' + email;
+      }
+    });
+  </script>
+</body>
+</html>
